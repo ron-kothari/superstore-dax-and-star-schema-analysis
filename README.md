@@ -1,6 +1,6 @@
 # 📊 Superstore Sales PowerBI Dashboard and Star Schema Analysis
 
-An interactive Power BI dashboard analyzing 3 years of Superstore sales data (2015 to 2018), built to demonstrate proficiency in DAX, data modeling, and dashboard design for executive decision making.
+An interactive Power BI dashboard analyzing 3 years of Superstore sales data, built to demonstrate proficiency in DAX, data modeling, and dashboard design for executive decision making.
 
 ## 🧭 Overview
 
@@ -50,7 +50,7 @@ Built on a star schema with one fact table and four dimension tables.
 
 ## 💡 Key Insights
 
-**High revenue states are losing momentum.** California is the largest market at $60M but only grew 15% YoY in 2018. Arizona (+269%) and Washington (+132%) grew far faster, suggesting resources may need to shift toward these emerging markets.
+**High revenue states are losing momentum.** California is the largest market at $60M but only grew 15% YoY. Arizona (+269%) and Washington (+132%) grew far faster, suggesting resources may need to shift toward these emerging markets.
 
 **Revenue size does not equal category health.** Bookcases generated $198M in total sales but showed negative YoY growth, a sign of pricing pressure or competition. The treemap makes this gap visible at a glance.
 
@@ -58,10 +58,10 @@ Built on a star schema with one fact table and four dimension tables.
 
 ## 📷 Screenshots
 
-**Executive Overview, 2018**
+**Executive Overview**
 ![Executive Overview 2018](screenshots/2018_page_1.png)
 
-**Geographic Insights, 2018**
+**Geographic Insights**
 ![Geographic Insights 2018](screenshots/2018_page_2.png)
 
 ## 🚀 How to Use
@@ -77,7 +77,6 @@ Built on a star schema with one fact table and four dimension tables.
 - **Filled map over bubble map** for better readability on small states and a consistent grayscale look
 - **Donut chart over pie chart** for a modern feel and open center space for a potential KPI overlay
 - **Top 10 limit** on the states table to keep focus on key markets
-- **2019 excluded** since incomplete data would distort YoY comparisons
 
 ## 📚 Skills Demonstrated
 
