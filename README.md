@@ -2,6 +2,8 @@
 
 An interactive Power BI dashboard analyzing 3 years of Superstore sales data, built to demonstrate proficiency in DAX, data modeling, and dashboard design for executive decision making.
 
+📊 [**Download the PowerBI Dashboard**](https://github.com/ron-kothari/superstore-dax-and-star-schema-analysis/blob/main/Superstore_Sales_Dashboard.pbix)
+
 ## 🧭 Overview
 
 This dashboard turns raw Superstore transactional data into business intelligence across two pages.
